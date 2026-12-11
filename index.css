@@ -1,0 +1,85 @@
+
+:root {
+    --green: #1b5e20;
+    --green-light: #e8f5e9;
+    --beige: #f7f4ee;
+    --orange: #e66c2c;
+    --white: #ffffff;
+    --dark: #1f2933;
+    --gray: #616e7c;
+    --border: #e4e7eb;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    background-color: var(--beige);
+    color: var(--dark);
+    padding: 40px 20px;
+}
+
+.question {
+    max-width: 900px;
+    margin: 0 auto 30px;
+    background-color: var(--white);
+    padding: 25px;
+    border-radius: 14px;
+    border: 1px solid var(--border);
+    box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+}
+
+.question h2 {
+    margin-bottom: 20px;
+    color: var(--green);
+    font-size: 1.25rem;
+}
+
+/* Hide checkbox */
+input[type="checkbox"] {
+    display: none;
+}
+
+/* Option Cards */
+.option-box {
+    display: inline-block;
+    padding: 15px 24px;
+    margin: 8px;
+    background-color: var(--white);
+    border: 2px solid var(--border);
+    border-radius: 12px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    font-weight: 500;
+}
+
+.option-box:hover {
+    border-color: var(--green);
+    background-color: var(--green-light);
+    transform: translateY(-2px);
+}
+
+/* When selected */
+input[type="checkbox"]:checked + .option-box {
+    background-color: var(--green);
+    color: white;
+    border-color: var(--green);
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .option-box {
+        display: block;
+        width: 100%;
+        margin: 8px 0;
+        text-align: center;
+    }
+
+    .question {
+        padding: 20px;
+    }
+}
